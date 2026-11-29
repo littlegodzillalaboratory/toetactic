@@ -12,7 +12,7 @@
 
 # Toetactic
 
-A terminal Tic Tac Toe game where you can battle five AI opponents:
+A terminal Tic Tac Toe game where you can battle AI opponents:
 
 * Dikembe: purely defensive, focused on blocking your lines.
 * Godzilla: aggressive, always looking for direct winning opportunities.
@@ -72,3 +72,8 @@ Build reports:
 * [API Documentation](https://littlegodzillalaboratory.github.io/toetactic/doc/sphinx/index.html)
 
 <!-- END:BUILD_REPORTS -->
+
+Related projects:
+
+* [TicTacToe Policy](https://github.com/littlegodzillalaboratory/tictactoe-policy) - Small PyTorch policy for configurable-size Tic-Tac-Toe boards
+* [TicTacToe Models](https://github.com/littlegodzillalaboratory/tictactoe-models) - Trained policy models and evaluation metadata for configurable-size Tic-Tac-Toe
