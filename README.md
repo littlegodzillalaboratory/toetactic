@@ -18,7 +18,7 @@ A terminal Tic Tac Toe game where you can battle AI opponents:
 * Godzilla: aggressive, always looking for direct winning opportunities.
 * Noober: picks any legal move at random, hoping for luck.
 * Eleanor: builds rows and columns, avoiding diagonals unless it has no other legal move.
-* Lisa: uses a trained neural policy published by TicTacToe Models.
+* Lisa: uses a trained neural policy published by [TicTacToe Models](https://github.com/littlegodzillalaboratory/tictactoe-models).
 
 ![Toetactic Board Screenshot](screenshots/board.png)
 
